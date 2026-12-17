@@ -1,9 +1,8 @@
-# Project History
+# Introduction
 
-This documentation project started as a simple collection of notes about collaborative workflows. Over time, it evolved into a controlled environment for practicing real version control techniques.
 
-Initially, only a single contributor updated these files. As more people joined, it became clear that branches, pull requests, and reviews were necessary to keep the history organized and understandable.
+This documentation project is a simple collection of notes about collaborative workflows. It is designed to help learners practice real version control techniques such as branching, pull requests, and code review.
 
-Today, the repository is used by small groups to simulate how a team would maintain documentation over multiple iterations.
+The goal is to understand how teams work together on shared files while keeping a clear and organized history.
 
-This history section has been updated as part of collaborative work.
+This introduction has been updated as part of collaborative work.
